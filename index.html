@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Idea Originality Index</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+<header>
+<h1>🚀 Idea Originality Index</h1>
+<p>Discover how unique your startup idea really is</p>
+</header>
+
+<div class="search-box">
+
+<input
+id="ideaInput"
+type="text"
+placeholder="Enter your startup idea..."
+>
+
+<button onclick="analyzeIdea()">
+Analyze Idea
+</button>
+
+</div>
+
+<div class="dashboard">
+
+<div class="card score-card">
+<h2>Originality Score</h2>
+<div id="score">--</div>
+</div>
+
+<div class="card">
+<h2>Innovation Level</h2>
+<p id="innovation">Waiting for analysis...</p>
+</div>
+
+<div class="card">
+<h2>Market Potential</h2>
+<p id="market">--</p>
+</div>
+
+<div class="card">
+<h2>Startup Readiness</h2>
+<p id="readiness">--</p>
+</div>
+
+</div>
+
+<div class="big-card">
+
+<h2>🔍 Similar Projects</h2>
+
+<ul id="projects">
+<li>Waiting for analysis...</li>
+</ul>
+
+</div>
+
+<div class="big-card">
+
+<h2>💡 Unique Opportunities</h2>
+
+<ul id="unique">
+<li>Waiting for analysis...</li>
+</ul>
+
+</div>
+
+<div class="big-card">
+
+<h2>📈 SWOT Analysis</h2>
+
+<div id="swot">
+
+<p><strong>Strengths:</strong> --</p>
+
+<p><strong>Weaknesses:</strong> --</p>
+
+<p><strong>Opportunities:</strong> --</p>
+
+<p><strong>Threats:</strong> --</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
